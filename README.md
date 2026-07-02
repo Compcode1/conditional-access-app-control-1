@@ -1,4 +1,4 @@
-## Repository Project Description (297 Characters)
+## Project Description 
 Documentation of an identity security engineering project configuring a Microsoft Entra ID (MEID) Conditional Access (CA) policy to block file downloads in Office 365 SharePoint Online (SPO) using Conditional Access App Control (CAAC), isolating a silent policy bypass to a tenant licensing deficit.
 
 ---
